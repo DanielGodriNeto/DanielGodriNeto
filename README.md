@@ -72,7 +72,7 @@ More: [portfolio](https://resume-portifolio-vagas-ebd126.gitlab.io/) (PT / EN / 
 ## Education
 
 - B.Sc. Computer Science, PUC-PR (2026 to present). 1st place on the Rock-Paper-Scissors project and 2nd place on Battleship in Algorithmic Reasoning.
-- English C1 (EF SET). Japanese in progress: [daily study notes](https://github.com/DanielGodriNeto/Guia-de-estudos-Portugues-e-Ingles-para-Japones) with spaced repetition.
+- English C2 (EF SET). Japanese in progress: [daily study notes](https://github.com/DanielGodriNeto/Guia-de-estudos-Portugues-e-Ingles-para-Japones) with spaced repetition.
 
 <details>
 <summary>Certifications</summary>
