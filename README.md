@@ -74,13 +74,58 @@ More: [portfolio](https://resume-portifolio-vagas-ebd126.gitlab.io/) (PT / EN / 
 - B.Sc. Computer Science, PUC-PR (2026 to present). 1st place on the Rock-Paper-Scissors project and 2nd place on Battleship in Algorithmic Reasoning.
 - English C2 (EF SET). Japanese in progress: [daily study notes](https://github.com/DanielGodriNeto/Guia-de-estudos-Portugues-e-Ingles-para-Japones) with spaced repetition.
 
+### Certifications
+
+<table>
+  <tr>
+    <td width="25%" align="center" valign="top">
+      <a href="https://coursera.org/verify/professional-cert/0OJAM6LTNZGI"><img src="./certificates/google-ai-professional-certificate.png" width="110" height="110" alt="Google AI Professional Certificate" title="Google AI Professional Certificate"></a><br>
+      <b>Google AI Professional Certificate</b><br>
+      Google / Coursera, Jul 2026. Seven courses on practical generative AI with Gemini.
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="https://credentials.databricks.com/d4adbb5c-42c1-496a-992a-0aa36e491db3"><img src="./certificates/databricks-generative-ai-fundamentals.png" width="110" height="110" alt="Databricks Generative AI Fundamentals" title="Databricks Generative AI Fundamentals"></a><br>
+      <b>Databricks Generative AI Fundamentals</b><br>
+      Databricks Academy, Dec 2026. LLM app architecture, RAG, fine-tuning vs prompt engineering, evaluation and governance.
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="https://github.com/DanielGodriNeto/AWS-Cloud-Practitioner-Essentials/blob/main/assets/aws-cloud-practitioner-certificate.png"><img src="./certificates/aws-cloud-practitioner-essentials.png" width="110" height="110" alt="AWS Cloud Practitioner Essentials" title="AWS Cloud Practitioner Essentials"></a><br>
+      <b>AWS Cloud Practitioner Essentials</b><br>
+      AWS Training, Dec 2026. Core AWS services, IAM, pricing and the Well-Architected Framework.
+    </td>
+    <td width="25%" align="center" valign="top">
+      <a href="https://academy.claude.com/verify/797c190354d46b497912b2461029f67a"><img src="./certificates/claude-academy-ai-fluency.png" width="110" height="110" alt="Claude Academy AI Fluency: Framework and Foundations" title="Claude Academy AI Fluency: Framework and Foundations"></a><br>
+      <b>Claude Academy, AI Fluency</b><br>
+      Anthropic, Dec 2026. The 4D framework and critical checking of model output. <a href="https://github.com/DanielGodriNeto/AI-Fluency-Framework-Foundations">Notes</a>.
+    </td>
+  </tr>
+</table>
+
 <details>
-<summary>Certifications</summary>
+<summary><b>All certifications (16)</b></summary>
 <br>
 
-Google AI Professional Certificate, Foundations of Cybersecurity (Google), Empreendedorismo (SEBRAE, 4 tracks).
+**Google AI Professional Certificate, courses** (Google / Coursera, Jul 2026). Each badge opens its public Coursera verification page.
 
-<img src="./certificates/google-ai-professional-certificate.png" width="260" alt="Google AI Professional Certificate">
+<a href="https://coursera.org/verify/XSKQQZLAN3RQ"><img src="./certificates/google-ai-fundamentals.png" width="110" height="110" alt="Google AI Fundamentals" title="Google AI Fundamentals"></a> <a href="https://coursera.org/verify/QB5WY0CC2SL3"><img src="./certificates/google-ai-for-brainstorming-and-planning.1.png" width="110" height="110" alt="Google Brainstorming and Planning" title="Google Brainstorming and Planning"></a> <a href="https://coursera.org/verify/CB79L5SZEKGL"><img src="./certificates/google-ai-for-research-and-insights.png" width="110" height="110" alt="Google Research and Insights" title="Google Research and Insights"></a> <a href="https://coursera.org/verify/0K0NVT72293C"><img src="./certificates/google-ai-for-writing-and-communicating.png" width="110" height="110" alt="Google Writing and Communicating" title="Google Writing and Communicating"></a> <a href="https://coursera.org/verify/0H431NOK9TI0"><img src="./certificates/google-ai-for-content-creation.png" width="110" height="110" alt="Google Content Creation" title="Google Content Creation"></a> <a href="https://coursera.org/verify/IFI1MFAO13YM"><img src="./certificates/google-ai-for-data-analysis.png" width="110" height="110" alt="Google Data Analysis" title="Google Data Analysis"></a> <a href="https://coursera.org/verify/31YKY3VYDG0O"><img src="./certificates/google-ai-for-app-building.png" width="110" height="110" alt="Google App Building" title="Google App Building"></a>
+
+**HackerRank, REST API (Intermediate) and SQL (Basic)** (Dec 2026). Timed, proctored coding tests: consuming paginated REST APIs and aggregating JSON, and relational SQL (joins, grouping, subqueries, NULL handling).
+
+<a href="https://www.hackerrank.com/certificates/3d53ee0041dd"><img src="./certificates/hackerrank-rest-api-intermediate.png" width="110" height="110" alt="HackerRank REST API Intermediate" title="HackerRank REST API Intermediate"></a> <a href="https://www.hackerrank.com/certificates/fd42fbe736e7"><img src="./certificates/hackerrank-sql-basic.png" width="110" height="110" alt="HackerRank SQL Basic" title="HackerRank SQL Basic"></a>
+
+**Test Automation University, Introduction to Playwright and Advanced Playwright** (Dec 2026). E2E testing with Playwright: locators, web-first assertions, auth reuse with `storageState`, UI plus API tests, visual testing and CI.
+
+<a href="./certificates/proofs/tau-introduction-to-playwright.png"><img src="./certificates/tau-introduction-to-playwright.png" width="110" height="110" alt="TAU Introduction to Playwright" title="TAU Introduction to Playwright"></a> <a href="./certificates/proofs/tau-advanced-playwright.png"><img src="./certificates/tau-advanced-playwright.png" width="110" height="110" alt="TAU Advanced Playwright" title="TAU Advanced Playwright"></a>
+
+**EF SET English Certificate, C2 Proficient** (Aug 2026). Standardized reading and listening test on the CEFR scale.
+
+<a href="https://cert.efset.org/Fj5Ahr"><img src="./certificates/ef-set-english-c2.png" width="110" height="110" alt="EF SET English C2" title="EF SET English C2"></a>
+
+**PUC-PR, Raciocinio Algoritmico** (Apr 2026). 1st place in the Jokenpo project and 2nd place in Batalha Naval (group projects, no public verification page).
+
+<img src="./certificates/puc-pr-jokenpo-1st-place.png" width="110" height="110" alt="PUC-PR Jokenpo 1st place" title="PUC-PR Jokenpo 1st place"> <img src="./certificates/puc-pr-batalha-naval-2nd-place.png" width="110" height="110" alt="PUC-PR Batalha Naval 2nd place" title="PUC-PR Batalha Naval 2nd place">
+
+Also: [Foundations of Cybersecurity (Google)](https://coursera.org/verify/CIV6AUM7RHKF), Empreendedorismo (SEBRAE, 4 tracks).
 
 </details>
 
