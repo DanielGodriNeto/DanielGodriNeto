@@ -84,17 +84,6 @@ Google AI Professional Certificate, Foundations of Cybersecurity (Google), Empre
 
 </details>
 
-## Certifications & Badges
-
-<p>
-  <a href="https://www.hackerrank.com/certificates/fd42fbe736e7"><img src="https://img.shields.io/badge/HackerRank-SQL_(Basic)_·_FD42FBE736E7-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank SQL (Basic) Badge"></a>
-</p>
-<p>
-  <a href="https://github.com/DanielGodriNeto/HackerRank-SQL-Basic"><img src="./assets/badges/hackerrank-sql-basic.svg" width="320" alt="HackerRank Certified SQL (Basic) — ID FD42FBE736E7"></a>
-</p>
-
-- **HackerRank SQL (Basic)** (`ID: FD42FBE736E7`) — [Verify credential](https://www.hackerrank.com/certificates/fd42fbe736e7) · [Study Vault, 60k Benchmark & SQLite WASM Lab](https://github.com/DanielGodriNeto/HackerRank-SQL-Basic)
-
 ## Contact
 
 <a href="https://www.linkedin.com/in/danielgodrineto/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="mailto:godrineto@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a> <a href="https://resume-portifolio-vagas-ebd126.gitlab.io/"><img src="https://img.shields.io/badge/Portfolio-3B3A36?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio"></a>
