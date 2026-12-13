@@ -102,7 +102,7 @@ More: [portfolio](https://resume-portifolio-vagas-ebd126.gitlab.io/) (PT / EN / 
 </table>
 
 <details>
-<summary><b>All certifications (16)</b></summary>
+<summary><b>More certifications (16)</b></summary>
 <br>
 
 **Google AI Professional Certificate, courses** (Google / Coursera, Jul 2026). Each badge opens its public Coursera verification page.
