@@ -17,11 +17,11 @@ I'm a Computer Science student at PUC-PR (Curitiba, Brazil) building tools at th
 
 <div align="center">
   <a href="https://resume-portifolio-vagas-ebd126.gitlab.io/">
-    <img src="./assets/work/portfolio-scroll.webp" alt="Scrolling preview of my portfolio site: hero, projects, creations and contact" width="720">
+    <img src="./assets/work/portfolio-computer.webp" alt="Preview of my portfolio: an old 3D computer turns on and its desktop opens my projects as programs" width="720">
   </a>
   <br><br>
   <a href="https://resume-portifolio-vagas-ebd126.gitlab.io/"><img src="https://img.shields.io/badge/Open_the_portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white" alt="Open the portfolio"></a>
-  <br><sub>Trilingual (PT, EN, 日本語). Click the preview to open it.</sub>
+  <br><sub>An old computer that turns on as you scroll; each project opens as a program. PT, EN, 日本語. Click the preview to open it.</sub>
 </div>
 
 ## Selected work
