@@ -29,6 +29,20 @@ I'm a Computer Science student at PUC-PR (Curitiba, Brazil) building tools at th
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/DanielGodriNeto/godri"><img src="./assets/work/godri.png" alt="Godri browser"></a><br>
+      <b><a href="https://github.com/DanielGodriNeto/godri">Godri</a></b> &nbsp;<sub>Rust</sub><br>
+      Windows browser with two engines, Servo and Chromium (WebView2). If Servo fails on a page, the tab moves to Chromium and remembers the choice for that site. In beta.<br>
+      <a href="https://github.com/DanielGodriNeto/godri/releases/tag/v0.3.0-beta.1">Download the beta</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/DanielGodriNeto/slime-display"><img src="./assets/work/slime-display.png" alt="slime-display mockup"></a><br>
+      <b><a href="https://github.com/DanielGodriNeto/slime-display">slime-display</a></b> &nbsp;<sub>C++ and Python</sub><br>
+      Music display for an ESP32 touch board, with a Windows app that sends what is playing. Slime Rancher inspired fan project. The image is a mockup.<br>
+      <a href="https://github.com/DanielGodriNeto/slime-display">Source</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/DanielGodriNeto/cs2-trade-calculator"><img src="./assets/work/cs2-trade-calculator.png" alt="cs2-trade-calculator"></a><br>
       <b><a href="https://github.com/DanielGodriNeto/cs2-trade-calculator">cs2-trade-calculator</a></b> &nbsp;<sub>Python</sub><br>
       Read-only scanner for profitable CS2 trade-up contracts and Steam Market anomalies, with a React dashboard. It never logs into Steam or places orders.<br>
@@ -56,6 +70,8 @@ I'm a Computer Science student at PUC-PR (Curitiba, Brazil) building tools at th
     </td>
   </tr>
 </table>
+
+Open source: 5 merged pull requests in [Horizon](https://github.com/horizon-rust/horizon/pulls?q=is%3Apr+author%3ADanielGodriNeto+is%3Amerged).
 
 More: [portfolio](https://resume-portifolio-vagas-ebd126.gitlab.io/) (PT / EN / JP), [Cookie-Clicker-Mods](https://github.com/DanielGodriNeto/Cookie-Clicker-Mods), [Jogo-battleship](https://github.com/DanielGodriNeto/Jogo-battleship).
 
